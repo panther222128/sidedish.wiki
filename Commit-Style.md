@@ -1,8 +1,8 @@
-### Commit Contents
+## Commit Contents
 
 간략한 수행 내용과 왜 그 수행이 필요했는지 작성
 
-### Commit Type
+## Commit Type
 
 |타 입|내 용|
 |:-:|-|
